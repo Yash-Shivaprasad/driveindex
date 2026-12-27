@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Python environments and caches
+.venv/
+.venv-gui/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Build outputs (rebuild with packaging/build_dmg.sh)
+build/
+dist/
